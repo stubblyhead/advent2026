@@ -19,3 +19,11 @@ for i in most_common:
     product *= i[1]
 
 print(product)
+
+least_common = partcount_list[:3]
+print(least_common)
+product = 1
+for i in least_common:
+    product *= i[1]
+
+print(product)
