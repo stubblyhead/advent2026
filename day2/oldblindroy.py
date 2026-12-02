@@ -48,10 +48,13 @@ distances = {
     'vv': 6,
 }
 
-for t in testcases:
+def calc(route):
+    route = 'r' + route
     dist = 0
-    t = 'r' + t  #always start at 'r'
-    for i in range(len(t)-1):
-        step = t[i:i+2]
+    for i in range(len(route)-1):
+        step = route[i:i+2]
         dist += distances[step]
-    print(f'{t}:  {dist}')
+    print(dist)
+
+for t in testcases:
+    calc(t)
