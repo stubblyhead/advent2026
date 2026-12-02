@@ -8,6 +8,13 @@ testcases = [
     'vvvvvv'
 ]
 
+testcases2 = [
+    'rybryb',
+    'vrvbvg',
+    'groovyyoyo',
+    'roygbvroygbvroygbv'
+]
+
 # I'm sure there's a more elegant way to do this
 distances = {
     'ro': 1,
@@ -56,5 +63,12 @@ def calc(route):
         dist += distances[step]
     print(dist)
 
-for t in testcases:
-    calc(t)
+def rearrange(route):
+    rearrange = ''
+    for l in 'rvbgyo':
+        rearrange += (l * route.count(l))
+    return rearrange
+
+calc(instructions)
+
+calc(rearrange(instructions))
