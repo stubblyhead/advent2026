@@ -1,20 +1,6 @@
 with open('./input') as f:
     instructions = f.readline()
 
-testcases = [
-    'obbvb',
-    'roygbv',
-    'vbgyor',
-    'vvvvvv'
-]
-
-testcases2 = [
-    'rybryb',
-    'vrvbvg',
-    'groovyyoyo',
-    'roygbvroygbvroygbv'
-]
-
 # I'm sure there's a more elegant way to do this
 distances = {
     'ro': 1,
