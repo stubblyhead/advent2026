@@ -19,6 +19,8 @@ def countsquares(grid):
     count = 0
     for row in len(grid):
         for col in len(row):
+            pass
+
             
 
 if __name__ == '__main__':
